@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SwiftTube</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="popup">
+      <!-- Search form: input field and submit button for YouTube searches -->
+      <form id="search-form" class="search-form" role="search" autocomplete="off">
+        <label for="search-input" class="visually-hidden" data-i18n="searchPlaceholder">Search YouTube</label>
+        <input
+          id="search-input"
+          name="q"
+          type="search"
+          class="search-input"
+          data-i18n-attr="placeholder:searchPlaceholder"
+          spellcheck="false"
+          autocapitalize="off"
+          autocorrect="off"
+          required
+        />
+        <button id="search-button" type="submit" class="search-button" data-i18n="searchButton">
+          Search
+        </button>
+      </form>
+
+      <!-- Recent search history: rendered dynamically from stored keywords -->
+      <section class="history" aria-labelledby="history-heading">
+        <h2
+          id="history-heading"
+          class="history-heading"
+          data-i18n="recentHistoryHeading"
+          hidden
+        >
+          Recent searches
+        </h2>
+
+        <div
+          id="history-row"
+          class="history-row"
+          role="list"
+          aria-labelledby="history-heading"
+          tabindex="-1"
+          hidden
+        ></div>
+      </section>
+
+      <!-- Footer actions: clear history and external learn-more link -->
+      <div class="footer-actions">
+        <button
+          id="clear-history"
+          type="button"
+          class="action-link"
+          data-i18n="clearHistory"
+          hidden
+        >
+          Clear history
+        </button>
+        <a
+          id="learn-more"
+          href="https://coro-swiftkit.github.io/swifttube-website/"
+          class="action-link"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-i18n="learnMore"
+          >Learn more</a
+        >
+      </div>
+    </main>
+
+    <!-- Popup script: handles search logic, history storage, rendering, and interactions -->
+    <script src="popup.js"></script>
+  </body>
+</html>

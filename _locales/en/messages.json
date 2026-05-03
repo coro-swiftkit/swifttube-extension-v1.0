@@ -1,0 +1,54 @@
+{
+  "extName": {
+    "message": "SwiftTube",
+    "description": "The name of the extension."
+  },
+  "extDescription": {
+    "message": "Search YouTube swiftly from the toolbar popup or by right-clicking highlighted text.",
+    "description": "The description of the extension."
+  },
+  "searchPlaceholder": {
+    "message": "Search YouTube…",
+    "description": "Placeholder for the search input."
+  },
+  "searchButton": {
+    "message": "Search",
+    "description": "Label for the search submit button."
+  },
+  "recentHistoryHeading": {
+    "message": "Recent searches",
+    "description": "Heading shown above the recent history row."
+  },
+  "clearHistory": {
+    "message": "Clear history",
+    "description": "Link that clears all stored search history."
+  },
+  "learnMore": {
+    "message": "Learn more",
+    "description": "Link to documentation/help about the extension."
+  },
+  "contextMenuTitle": {
+    "message": "Search YouTube for \"%s\"",
+    "description": "Context menu entry shown when text is selected. %s is the selection."
+  },
+  "historyItemAria": {
+    "message": "Search YouTube for $KEYWORD$",
+    "description": "Accessible label for a history chip.",
+    "placeholders": {
+      "keyword": {
+        "content": "$1",
+        "example": "lofi beats"
+      }
+    }
+  },
+  "historyItemRemoveAria": {
+    "message": "Remove \"$KEYWORD$\" from history",
+    "description": "Accessible label for the per-chip remove (×) button.",
+    "placeholders": {
+      "keyword": {
+        "content": "$1",
+        "example": "lofi beats"
+      }
+    }
+  }
+}
